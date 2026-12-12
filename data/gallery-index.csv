@@ -1,0 +1,52 @@
+gallery_file,notebook_cell_one_based,output_one_based,caption,rights_status
+cell-22-output-01.png,22,1,Representative training examples — all five classes,User reports open licences; source-level records not supplied
+cell-22-output-03.png,22,3,Happy | Train | 1–50 of 160,User reports open licences; source-level records not supplied
+cell-22-output-05.png,22,5,Happy | Train | 51–100 of 160,User reports open licences; source-level records not supplied
+cell-22-output-07.png,22,7,Happy | Train | 101–150 of 160,User reports open licences; source-level records not supplied
+cell-22-output-09.png,22,9,Happy | Train | 151–160 of 160,User reports open licences; source-level records not supplied
+cell-22-output-11.png,22,11,Happy | Validation | 1–30 of 30,User reports open licences; source-level records not supplied
+cell-22-output-13.png,22,13,Sad | Train | 1–50 of 160,User reports open licences; source-level records not supplied
+cell-22-output-15.png,22,15,Sad | Train | 51–100 of 160,User reports open licences; source-level records not supplied
+cell-22-output-17.png,22,17,Sad | Train | 101–150 of 160,User reports open licences; source-level records not supplied
+cell-22-output-19.png,22,19,Sad | Train | 151–160 of 160,User reports open licences; source-level records not supplied
+cell-22-output-21.png,22,21,Sad | Validation | 1–30 of 30,User reports open licences; source-level records not supplied
+cell-22-output-23.png,22,23,Angry | Train | 1–50 of 160,User reports open licences; source-level records not supplied
+cell-22-output-25.png,22,25,Angry | Train | 51–100 of 160,User reports open licences; source-level records not supplied
+cell-22-output-27.png,22,27,Angry | Train | 101–150 of 160,User reports open licences; source-level records not supplied
+cell-22-output-29.png,22,29,Angry | Train | 151–160 of 160,User reports open licences; source-level records not supplied
+cell-22-output-31.png,22,31,Angry | Validation | 1–30 of 30,User reports open licences; source-level records not supplied
+cell-22-output-33.png,22,33,Surprised | Train | 1–50 of 160,User reports open licences; source-level records not supplied
+cell-22-output-35.png,22,35,Surprised | Train | 51–100 of 160,User reports open licences; source-level records not supplied
+cell-22-output-37.png,22,37,Surprised | Train | 101–150 of 160,User reports open licences; source-level records not supplied
+cell-22-output-39.png,22,39,Surprised | Train | 151–160 of 160,User reports open licences; source-level records not supplied
+cell-22-output-41.png,22,41,Surprised | Validation | 1–30 of 30,User reports open licences; source-level records not supplied
+cell-22-output-43.png,22,43,Neutral | Train | 1–50 of 160,User reports open licences; source-level records not supplied
+cell-22-output-45.png,22,45,Neutral | Train | 51–100 of 160,User reports open licences; source-level records not supplied
+cell-22-output-47.png,22,47,Neutral | Train | 101–150 of 160,User reports open licences; source-level records not supplied
+cell-22-output-49.png,22,49,Neutral | Train | 151–160 of 160,User reports open licences; source-level records not supplied
+cell-22-output-51.png,22,51,Neutral | Validation | 1–30 of 30,User reports open licences; source-level records not supplied
+cell-42-output-02.png,42,2,Happy | Grayscale images 1–50 of 190,User reports open licences; source-level records not supplied
+cell-42-output-04.png,42,4,Happy | Grayscale images 51–100 of 190,User reports open licences; source-level records not supplied
+cell-42-output-06.png,42,6,Happy | Grayscale images 101–150 of 190,User reports open licences; source-level records not supplied
+cell-42-output-08.png,42,8,Happy | Grayscale images 151–190 of 190,User reports open licences; source-level records not supplied
+cell-42-output-10.png,42,10,Sad | Grayscale images 1–50 of 190,User reports open licences; source-level records not supplied
+cell-42-output-12.png,42,12,Sad | Grayscale images 51–100 of 190,User reports open licences; source-level records not supplied
+cell-42-output-14.png,42,14,Sad | Grayscale images 101–150 of 190,User reports open licences; source-level records not supplied
+cell-42-output-16.png,42,16,Sad | Grayscale images 151–190 of 190,User reports open licences; source-level records not supplied
+cell-42-output-18.png,42,18,Angry | Grayscale images 1–50 of 190,User reports open licences; source-level records not supplied
+cell-42-output-20.png,42,20,Angry | Grayscale images 51–100 of 190,User reports open licences; source-level records not supplied
+cell-42-output-22.png,42,22,Angry | Grayscale images 101–150 of 190,User reports open licences; source-level records not supplied
+cell-42-output-24.png,42,24,Angry | Grayscale images 151–190 of 190,User reports open licences; source-level records not supplied
+cell-42-output-26.png,42,26,Surprised | Grayscale images 1–50 of 190,User reports open licences; source-level records not supplied
+cell-42-output-28.png,42,28,Surprised | Grayscale images 51–100 of 190,User reports open licences; source-level records not supplied
+cell-42-output-30.png,42,30,Surprised | Grayscale images 101–150 of 190,User reports open licences; source-level records not supplied
+cell-42-output-32.png,42,32,Surprised | Grayscale images 151–190 of 190,User reports open licences; source-level records not supplied
+cell-42-output-34.png,42,34,Neutral | Grayscale images 1–50 of 190,User reports open licences; source-level records not supplied
+cell-42-output-36.png,42,36,Neutral | Grayscale images 51–100 of 190,User reports open licences; source-level records not supplied
+cell-42-output-38.png,42,38,Neutral | Grayscale images 101–150 of 190,User reports open licences; source-level records not supplied
+cell-42-output-40.png,42,40,Neutral | Grayscale images 151–190 of 190,User reports open licences; source-level records not supplied
+cell-42-output-42.png,42,42,Happy — 10 test photographs,User reports open licences; source-level records not supplied
+cell-42-output-44.png,42,44,Sad — 10 test photographs,User reports open licences; source-level records not supplied
+cell-42-output-46.png,42,46,Angry — 10 test photographs,User reports open licences; source-level records not supplied
+cell-42-output-48.png,42,48,Surprised — 10 test photographs,User reports open licences; source-level records not supplied
+cell-42-output-50.png,42,50,Neutral — 10 test photographs,User reports open licences; source-level records not supplied

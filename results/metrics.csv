@@ -1,0 +1,5 @@
+evaluation,split,correct,total,accuracy_percent
+original_checkpoint,validation,140,150,93.33
+original_checkpoint,test,46,50,92.0
+independent_retraining,validation,127,150,84.67
+independent_retraining,test,38,50,76.0

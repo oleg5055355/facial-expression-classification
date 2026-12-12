@@ -1,0 +1,13 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+.env.*
+*.keras
+*.h5
+*.npy
+*.npz
+*.mhtml
+Facial_Expression_Dataset/
+CA2_research/
+private/
