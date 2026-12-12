@@ -7,7 +7,7 @@ An experimental investigation of five-class facial expression classification usi
 
 **[Full research report — all original notebook outputs](https://oleg5055355.github.io/facial-expression-classification/full-research-report.html)**
 
-[Download executed notebook (58.6 MB)](https://raw.githubusercontent.com/oleg5055355/facial-expression-classification/main/notebooks/research-with-outputs.ipynb) · [Source notebook (code only)](notebooks/research-source.ipynb) · [Portfolio report](https://oleg5055355.github.io/facial-expression-classification/) · [Research galleries](https://oleg5055355.github.io/facial-expression-classification/gallery.html) · [Recorded metrics](results/metrics.csv)
+[Download executed notebook (58.6 MB)](https://github.com/oleg5055355/facial-expression-classification/releases/download/research-v1.0/research-with-outputs.ipynb) · [Source notebook (code only)](notebooks/research-source.ipynb) · [Portfolio report](https://oleg5055355.github.io/facial-expression-classification/) · [Research galleries](https://oleg5055355.github.io/facial-expression-classification/gallery.html) · [Recorded metrics](results/metrics.csv)
 
 The full research report is the browser-rendered version of the original executed notebook, including its charts, diagrams, image galleries, animation, tables and recorded outputs. Download the executed notebook to inspect it locally in Jupyter or PyCharm.
 
