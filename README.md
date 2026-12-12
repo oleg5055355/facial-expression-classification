@@ -5,7 +5,11 @@ Final-year BSc (Hons) Computing with Machine Learning & AI — Deep Learning and
 
 An experimental investigation of five-class facial expression classification using custom CNNs, hybrid CNN–LSTM models, transfer learning, controlled experiments and explainable AI.
 
-[Research source notebook](notebooks/research-source.ipynb) · [Portfolio report (HTML source)](docs/index.html) · [Research galleries](docs/gallery.html) · [Recorded metrics](results/metrics.csv)
+**[Full research report — all original notebook outputs](https://oleg5055355.github.io/facial-expression-classification/full-research-report.html)**
+
+[Executed notebook (.ipynb)](notebooks/research-with-outputs.ipynb) · [Source notebook (code only)](notebooks/research-source.ipynb) · [Portfolio report](https://oleg5055355.github.io/facial-expression-classification/) · [Research galleries](https://oleg5055355.github.io/facial-expression-classification/gallery.html) · [Recorded metrics](results/metrics.csv)
+
+The full research report is the browser-rendered version of the original executed notebook, including its charts, diagrams, image galleries, animation, tables and recorded outputs. The executed notebook is also available for download; GitHub may not render a notebook of this size directly.
 
 ![Research summary](docs/assets/research-summary.png)
 
@@ -55,7 +59,7 @@ Python 3.12.16 · TensorFlow 2.21.0 · Keras 3.15.1 · OpenCV 4.13.0 · NumPy ·
 
 ## Repository scope and reproducibility
 
-This portfolio edition contains an output-cleared research notebook, selected aggregate plots extracted from the submitted notebook, the five search criteria, recorded summary metrics and 51 original notebook gallery panels. It is **not a standalone executable training release**. The private dataset, original model checkpoint, research ledgers, weights and submission assets are not included; the original notebook depends on them and verifies their hashes. See [data policy](data/README.md) and [gallery index](data/gallery-index.csv).
+This portfolio edition contains the complete executed research notebook with its recorded outputs, the original HTML report, an output-cleared source notebook for convenient code inspection, selected aggregate plots, the five search criteria, recorded summary metrics and 51 original notebook gallery panels. The public copies redact the student number and local absolute project path; the original visual assets and experimental outputs are unchanged. It is **not a standalone executable training release**. The private dataset, original model checkpoint, research ledgers, weights and submission assets are not included; the original notebook depends on them and verifies their hashes. See [data policy](data/README.md) and [gallery index](data/gallery-index.csv).
 
 ## Ethics and limitations
 
