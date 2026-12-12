@@ -20,6 +20,12 @@ The original checkpoint reproduced all 200 recorded class predictions. Fresh tra
 
 ![Confusion matrices](docs/assets/confusion-matrices.png)
 
+## Rotating 3D PCA — Learned feature space
+
+![Rotating three-dimensional PCA of development features](docs/assets/05_pca_3d_rotation_fullwidth_slow.gif)
+
+Three-dimensional PCA of learned features from 950 development photographs (training and validation only). The first three principal components explain 91.73% of variance. Feature coordinates remain fixed while the viewing angle rotates through 360° every 7.2 seconds. This visualisation is exploratory; the independent test set is excluded.
+
 ## Research design
 
 - 1,000 manually selected photographs: happy, sad, angry, surprised and neutral (200 per class).
